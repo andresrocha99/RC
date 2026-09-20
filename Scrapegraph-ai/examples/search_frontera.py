@@ -19,7 +19,7 @@ graph_config = {
 
 # Create the SearchGraph
 search_graph = SearchGraph(
-    prompt="Find all mentions and reports about 'comunicados de frontera' (border reports/communications)",
+    prompt="Find all mentions and information about 'comandos de frontera' (border commands/military units)",
     config=graph_config,
 )
 

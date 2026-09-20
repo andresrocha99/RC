@@ -1,11 +1,11 @@
-# Border Communications Web Scraping
+# Border Commands (Comandos de Frontera) Web Scraping
 
-Scripts para extraer y analizar menciones de comunicados de frontera de la web usando ScrapeGraphAI.
+Scripts para extraer y analizar menciones de comandos de frontera de la web usando ScrapeGraphAI.
 
 ## Archivos
 
 ### 1. `search_frontera.py`
-Script simple que busca en Google y extrae todas las menciones sobre "comunicados de frontera".
+Script simple que busca en Google y extrae todas las menciones sobre "comandos de frontera".
 
 **Uso:**
 ```bash

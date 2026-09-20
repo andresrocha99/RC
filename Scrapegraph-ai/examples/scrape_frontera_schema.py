@@ -38,13 +38,13 @@ sources = [
     "https://www.infobae.com",
 ]
 
-print("🔍 Searching for border communications mentions...\n")
+print("🔍 Searching for 'comandos de frontera' mentions...\n")
 
 for url in sources[:1]:  # Start with first source
     print(f"📍 Scraping: {url}\n")
 
     smart_scraper = SmartScraper(
-        prompt="""Find all mentions and reports about border communications (comunicados de frontera).
+        prompt="""Find all mentions and reports about border communications (comandos de frontera).
         Extract the title, source, date, summary, location, and key points for each report found.
         Focus on official communications and verified reports.""",
         source=url,

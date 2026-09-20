@@ -35,8 +35,8 @@ print("🔍 Scraping border communications with Ollama...\n")
 print(f"📍 Source: {url}\n")
 
 smart_scraper = SmartScraper(
-    prompt="""Find mentions about 'comunicados de frontera' (border communications/reports).
-    Extract title, source, date, summary, location, and key points for each report.""",
+    prompt="""Find mentions about 'comandos de frontera' (border commands/military units).
+    Extract title, source, date, summary, location, and key points for each mention.""",
     source=url,
     schema=BorderReports,
     config=graph_config,
